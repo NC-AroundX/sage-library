@@ -366,6 +366,16 @@ frontmatter(메타데이터) → 한 줄 정의 → 개요 → 핵심 인사이�
 | 예루살렘의 아이히만 | 한나 아렌트 | 정치·사회 | 전체주의, 홀로코스트, 악의평범성, 재판기록, 윤리학 | `books/eichmann-in-jerusalem.md` |
 | 인간불평등기원론 | 장 자크 루소 | 정치·사회 | 계몽주의, 사회계약론, 자연상태, 소유권, 불평등 | `books/discourse-on-inequality.md` |
 | 여성의 권리 옹호 | 메리 울스턴크래프트 | 정치·사회 | 여성주의, 계몽주의, 교육론, 권리담론, 초기페미니즘 | `books/vindication-of-rights-of-woman.md` |
+| 제2의 성 | 시몬 드 보부아르 | 정치·사회 | 여성주의, 실존주의, 타자성, 젠더, 프랑스철학 | `books/the-second-sex.md` |
+| 자살론 | 에밀 뒤르켐 | 정치·사회 | 사회학, 아노미, 통계방법론, 사회통합, 근대성 | `books/suicide-durkheim.md` |
+| 집단행동의 논리 | 맨서 올슨 | 경제·경영 | 공공재, 무임승차, 선택적인센티브, 조직이론 | `books/logic-of-collective-action.md` |
+| 세계화와 그 불만 | 조지프 스티글리츠 | 경제·경영 | 세계화, IMF, 워싱턴컨센서스, 개발경제학 | `books/globalization-and-its-discontents.md` |
+| 성장의 한계 | 로마클럽(도넬라 메도즈 외) | 경제·경영 | 지속가능성, 시스템다이내믹스, 환경, 자원고갈 | `books/limits-to-growth.md` |
+| 국가의 흥망 | 폴 케네디 | 경제·경영 | 패권, 제국의과잉팽창, 지정학, 군사경제 | `books/rise-and-fall-of-great-powers.md` |
+| 정치경제학의 원리 | 존 스튜어트 밀 | 경제·경영 | 고전경제학, 분배와생산, 사회개혁, 공리주의 | `books/principles-of-political-economy-mill.md` |
+| 경제표 | 프랑수아 케네 | 경제·경영 | 중농주의, 순생산, 경제순환, 경제모형 | `books/tableau-economique.md` |
+| 인간의 유래 | 찰스 다윈 | 과학·자연 | 진화론, 성선택, 인류의기원, 공감의진화 | `books/descent-of-man.md` |
+| 자연사 (뷔퐁) | 뷔퐁 | 과학·자연 | 박물학, 계몽주의과학, 종분류, 지구사 | `books/natural-history-buffon.md` |
 
 ### 대표 조합 시나리오
 

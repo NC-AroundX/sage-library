@@ -376,6 +376,16 @@ frontmatter(메타데이터) → 한 줄 정의 → 개요 → 핵심 인사이�
 | 경제표 | 프랑수아 케네 | 경제·경영 | 중농주의, 순생산, 경제순환, 경제모형 | `books/tableau-economique.md` |
 | 인간의 유래 | 찰스 다윈 | 과학·자연 | 진화론, 성선택, 인류의기원, 공감의진화 | `books/descent-of-man.md` |
 | 자연사 (뷔퐁) | 뷔퐁 | 과학·자연 | 박물학, 계몽주의과학, 종분류, 지구사 | `books/natural-history-buffon.md` |
+| 식물의 교배에 관한 실험 (멘델의 유전법칙 논문, 선집) | 그레고어 멘델 | 과학·자연 | 유전학, 통계적사고, 완두콩실험, 과학방법론 | `books/mendel-laws-of-heredity.md` |
+| 파스퇴르 미생물설 논고 (선집) | 루이 파스퇴르 | 과학·자연 | 미생물학, 세균설, 과학방법론, 백신 | `books/pasteur-germ-theory.md` |
+| 성운의 세계 | 에드윈 허블 | 과학·자연 | 천문학, 우주론, 은하, 팽창우주 | `books/realm-of-the-nebulae.md` |
+| 비글호 항해기 | 찰스 다윈 | 과학·자연 | 자연사, 탐험기, 관찰과귀납, 지질학 | `books/voyage-of-the-beagle.md` |
+| 협상의 기술 (Getting to Yes) | 로저 피셔·윌리엄 유리 | 전략·리더십 | 협상론, 커뮤니케이션, 갈등관리, 비즈니스스킬 | `books/getting-to-yes.md` |
+| 항공전론 (란체스터 전략론, 선집) | 프레더릭 란체스터 | 전략·리더십 | 군사전략, 수리적사고, 경영전략, 집중의법칙 | `books/lanchester-strategy.md` |
+| 전쟁술 | 앙리 조미니 | 전략·리더십 | 군사전략, 나폴레옹전쟁, 결정적지점, 내선작전 | `books/jomini-art-of-war.md` |
+| 유격전론 | 마오쩌둥 | 전략·리더십 | 게릴라전, 비정규전, 중국현대사, 정치군사이론 | `books/on-guerrilla-warfare.md` |
+| 귀곡자 (선집) | 귀곡자(전) | 전략·리더십 | 종횡가, 설득술, 유세, 처세술 | `books/guiguzi.md` |
+| 소학 (선집) | 주희·유청지 편 | 자기수양·삶 | 성리학, 유교교육, 수신, 예절 | `books/xiaoxue.md` |
 
 ### 대표 조합 시나리오
 
